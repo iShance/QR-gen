@@ -1,6 +1,6 @@
-# QR Studio (Single‑File QR Generator)
+# QR Studio (Static QR Generator)
 
-A client-side QR code generator built as a single HTML file.
+A client-side QR code generator built with separate HTML, CSS, and JavaScript files.
 
 - No backend, no accounts, no tracking
 - Live preview
@@ -11,7 +11,9 @@ A client-side QR code generator built as a single HTML file.
 
 ## Files
 
-- `qr-studio.html` — the full app (HTML + CSS + JavaScript)
+- `qr-studio.html` — the app markup
+- `qr-studio.css` — the app styles
+- `qr-studio.js` — the app behavior
 
 ## How to run
 
@@ -84,7 +86,7 @@ Copies the exported QR image to the clipboard using the Web Clipboard API.
 
 ## How it works (under the hood)
 
-`qr-studio.html` holds a small state object and regenerates the QR whenever state changes.
+`qr-studio.js` holds a small state object and regenerates the QR whenever state changes.
 
 ### Core pipeline
 
